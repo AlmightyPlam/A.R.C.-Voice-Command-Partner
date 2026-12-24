@@ -1,2 +1,4 @@
-# A.R.C.-Voice-Command-Partner
-A.R.C. (Automated Response Centre) is a lightweight Windows assistant that lets you control your PC with your voice. Create custom commands, launch applications, automate tasks and manage your system hands-free. With a simple interface and background operation, ARC makes controlling your computer easier than ever.
+### How to use A.R.C.!
+1. Download .NET 10 SDK at https://dotnet.microsoft.com/download for it to work and check if the installation went smoothly.
+2. Open the ARC Folder and find "Build.bat" click it and the app installation will begin.
+3. After the installation of A.R.C. was done open the publish folder and you will find "ARC.exe" click it and the app will start running!
